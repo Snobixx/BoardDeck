@@ -1,0 +1,95 @@
+# LICENCE PROPRIÉTAIRE | TOUS DROITS RÉSERVÉS
+
+**Copyright © 2026 Snobix. Tous droits réservés.**
+
+## 1. Propriété intellectuelle
+
+Le logiciel, son code source, son architecture, ses interfaces, ses éléments graphiques, ses fonctionnalités, sa documentation et l'ensemble de ses composants originaux sont et demeurent la propriété exclusive de leur auteur et de leurs ayants droit.
+
+Aucun élément de cette licence ne constitue une cession de droits de propriété intellectuelle.
+
+## 2. Autorisation d'utilisation
+
+L'auteur accorde à toute personne physique ou morale une licence d'utilisation :
+
+- Non exclusive ;
+- Mondiale ;
+- Gratuite ;
+- Non transférable ;
+- Valable pour un usage personnel ou professionnel.
+
+Cette autorisation permet notamment :
+
+- De télécharger le logiciel depuis ses sources officielles ;
+- De l'installer sur un ou plusieurs appareils Windows ;
+- De l'utiliser librement, y compris dans un environnement professionnel ou commercial ;
+- De l'exécuter conformément à sa destination.
+
+Cette autorisation ne confère aucun droit de propriété sur le logiciel.
+
+## 3. Restrictions
+
+Sans autorisation écrite préalable de l'auteur, il est strictement interdit, dans les limites permises par la législation applicable, de :
+
+- Copier, reproduire ou redistribuer le code source ;
+- Publier ou mettre à disposition une version modifiée du logiciel ;
+- Modifier, adapter ou créer une œuvre dérivée du logiciel ;
+- Réutiliser tout ou partie du code dans un autre projet ;
+- Revendre, louer, sous-licencier ou commercialiser le logiciel ou ses composants ;
+- Republier le logiciel sur une autre plateforme en tant que distribution indépendante ;
+- S'approprier la paternité du projet ou prétendre en être l'auteur ;
+- Supprimer ou altérer les mentions de propriété intellectuelle ;
+- Extraire ou réutiliser les ressources, interfaces ou éléments originaux du logiciel.
+
+Les exceptions impératives prévues par la législation applicable demeurent réservées.
+
+## 4. Code source
+
+Le code source du logiciel n'est pas fourni au public.
+
+Sa consultation, sa communication, sa reproduction ou sa réutilisation nécessitent une autorisation écrite préalable de son propriétaire, sauf exceptions légales applicables.
+
+La mise à disposition d'une version compilée du logiciel ne donne aucun droit d'accès au code source.
+
+## 5. Utilisation commerciale
+
+L'utilisation du logiciel dans un cadre professionnel ou commercial est autorisée.
+
+Toutefois, cette autorisation concerne uniquement l'utilisation du logiciel et ne permet pas à un tiers de le revendre, de le redistribuer, de le commercialiser ou de l'intégrer à un produit tiers sans accord écrit préalable de l'auteur.
+
+## 6. Absence de garantie
+
+Le logiciel est fourni « en l'état », dans les limites permises par la législation applicable.
+
+L'auteur ne garantit pas l'absence totale d'erreurs, d'interruptions ou d'incompatibilités.
+
+Cette disposition ne limite pas les garanties et responsabilités auxquelles il ne peut légalement être dérogé.
+
+## 7. Violation de la licence
+
+Toute utilisation non autorisée du logiciel, toute reproduction illicite ou toute atteinte aux droits de propriété intellectuelle de l'auteur pourra faire l'objet de mesures légales appropriées.
+
+L'auteur se réserve le droit de demander réparation du préjudice subi conformément à la législation applicable.
+
+## 8. Modifications de la licence
+
+L'auteur se réserve le droit de modifier les conditions de cette licence pour les versions futures du logiciel.
+
+Les versions précédemment distribuées restent soumises aux conditions applicables lors de leur mise à disposition, sauf accord contraire ou disposition légale impérative.
+
+## 9. Droit applicable
+
+La présente licence est régie par le droit français, sous réserve des règles impératives applicables.
+
+Toute disposition jugée invalide n'affectera pas la validité des autres dispositions.
+
+---
+
+**Tous droits réservés.**
+
+Aucune autorisation de réutilisation, de modification ou de redistribution du logiciel n'est accordée au-delà des droits expressément prévus dans cette licence.
+
+**Auteur :** Snobix
+**Projet :** BoardDeck
+**Contact :** Soon..  
+**Année :** 2026
