@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="fr" data-theme="ocean">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070e1c">
+  <meta name="description" content="BoardDeck transforme votre PC Windows et votre téléphone en stream deck personnalisable.">
+  <title>BoardDeck — Votre setup, un seul geste</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Passer au contenu</a>
+
+  <header class="site-header">
+    <a class="brand" href="#accueil" aria-label="BoardDeck, accueil">
+      <span class="brand-mark" aria-hidden="true">
+        <img src="logo.png" alt="" width="40" height="40">
+      </span>
+      <span>Board<span class="brand-light">Deck</span></span>
+    </a>
+
+    <nav class="main-nav" aria-label="Navigation principale">
+      <a href="#fonctions">Fonctionnalités</a>
+      <a href="#telechargement">Téléchargement</a>
+      <a href="#licence">Licence</a>
+    </nav>
+
+    <div class="header-actions">
+      <label class="sr-only" for="theme-select">Thème du site</label>
+      <select id="theme-select" class="theme-select">
+        <option value="obsidian">Obsidienne</option>
+        <option value="amber">Ambre</option>
+        <option value="ocean" selected>Océan</option>
+        <option value="light">Light Studio</option>
+      </select>
+      <a class="button button-small button-primary" href="#telechargement">Télécharger</a>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="hero section-wrap" id="accueil">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-pulse"></span> LE STREAM DECK LOGICIEL POUR WINDOWS</p>
+        <h1>Votre setup.<br><span class="gradient-text">Un seul geste.</span></h1>
+        <p class="hero-intro">
+          Transformez votre clavier et votre téléphone en tableau de commandes.
+          Lancez vos applications, gérez vos médias et déclenchez vos actions depuis un seul endroit.
+        </p>
+        <div class="hero-buttons">
+          <a class="button button-primary download-link" href="https://github.com/Snobixx/BoardDeck/releases/latest" target="_blank" rel="noopener noreferrer">
+            Télécharger BoardDeck
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M10 4l6 6-6 6"/></svg>
+          </a>
+          <a class="button button-quiet" href="#fonctions">Découvrir l'application</a>
+        </div>
+        <div class="hero-facts">
+          <span><i class="fact-check">✓</i> Windows 64 bits</span>
+          <span><i class="fact-check">✓</i> Aucun .NET à installer</span>
+          <span class="version-pill">Version <strong id="latest-version">1.0.2</strong></span>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <div class="art-glow"></div>
+        <div class="app-preview" id="app-preview" role="img" aria-label="Aperçu de l'interface BoardDeck avec ses boutons personnalisables">
+          <div class="preview-titlebar">
+            <div class="preview-brand"><span class="mini-mark">B</span> BoardDeck</div>
+            <div class="window-controls" aria-hidden="true"><span></span><span></span><span></span></div>
+          </div>
+          <div class="preview-layout">
+            <aside class="preview-rail" aria-hidden="true">
+              <span class="rail-icon active">▦</span>
+              <span class="rail-icon">⌨</span>
+              <span class="rail-icon">▯</span>
+              <span class="rail-spacer"></span>
+              <span class="rail-icon settings-glyph">⚙</span>
+            </aside>
+            <div class="preview-content">
+              <div class="preview-heading">
+                <strong>Deck</strong>
+                <span class="page-chip">Principal <b>⌄</b></span>
+              </div>
+              <div class="preview-update"><span></span> Mise à jour disponible</div>
+              <div class="key-grid">
+                <div class="deck-key key-blue"><span class="key-symbol">◖))</span><b>Volume -</b><small>Audio</small></div>
+                <div class="deck-key"><span class="key-symbol">◖))</span><b>Volume +</b><small>Audio</small></div>
+                <div class="deck-key"><span class="key-symbol">◖×</span><b>Muet Audio</b><small>Audio</small></div>
+                <div class="deck-key"><span class="key-symbol">♩</span><b>Muet Discord</b><small>Raccourci</small></div>
+                <div class="deck-key"><span class="key-symbol">◁|</span><b>Précédent</b><small>Média</small></div>
+                <div class="deck-key"><span class="key-symbol">▷</span><b>Play / Pause</b><small>Média</small></div>
+                <div class="deck-key"><span class="key-symbol">⇥</span><b>Scène OBS</b><small>Application</small></div>
+                <div class="deck-key"><span class="key-symbol">◎</span><b>Discord</b><small>Application</small></div>
+                <div class="deck-key"><span class="key-symbol">⌂</span><b>Verrouiller</b><small>Système</small></div>
+                <div class="deck-key deck-empty"><span>+</span></div>
+              </div>
+            </div>
+            <div class="preview-inspector">
+              <strong>Propriétés</strong>
+              <span>Nom</span><div class="fake-input">Scène OBS</div>
+              <span>Action</span><div class="fake-input">Changer de scène</div>
+              <span>Couleur</span><div class="fake-color"><i></i></div>
+              <div class="fake-save">Enregistrer</div>
+            </div>
+          </div>
+        </div>
+        <div class="art-caption"><span class="caption-dot"></span> Un aperçu de votre espace de contrôle</div>
+      </div>
+    </section>
+
+    <section class="trust-strip section-wrap" aria-label="Points forts">
+      <span>Une interface, vos actions essentielles</span>
+      <i></i>
+      <span>PC + téléphone sur votre réseau local</span>
+      <i></i>
+      <span>Vos thèmes, votre style</span>
+    </section>
+
+    <section class="section-wrap feature-section" id="fonctions">
+      <div class="section-heading">
+        <p class="eyebrow">FAIT POUR VOTRE QUOTIDIEN</p>
+        <h2>Moins de clics.<br><span class="muted-heading">Plus de contrôle.</span></h2>
+        <p>Un panneau de contrôle personnalisable qui s'adapte à votre façon de jouer, créer et travailler.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="feature-icon icon-apps">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg>
+          </div>
+          <h3>Vos actions, vos règles</h3>
+          <p>Créez des boutons pour ouvrir des applications, envoyer des raccourcis, piloter le volume ou enchaîner plusieurs actions.</p>
+          <span class="feature-tag">Boutons personnalisés</span>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon icon-phone">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10 18.5h4"/></svg>
+          </div>
+          <h3>Le mobile devient la télécommande</h3>
+          <p>Connectez votre téléphone ou votre tablette au PC sur le réseau local. Rien à installer sur le mobile : le navigateur suffit.</p>
+          <span class="feature-tag">Connexion LAN sécurisée</span>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon icon-macro">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 12h10M4 19h16"/><circle cx="18" cy="12" r="2"/><circle cx="8" cy="5" r="2"/></svg>
+          </div>
+          <h3>Un bouton, plusieurs étapes</h3>
+          <p>Composez vos macros pour exécuter une suite d'actions en un seul appui et gardez vos commandes organisées par page.</p>
+          <span class="feature-tag">Macros & pages</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-wrap workflow-section">
+      <div class="workflow-card">
+        <div class="workflow-copy">
+          <p class="eyebrow">PRÊT EN QUELQUES INSTANTS</p>
+          <h2>Installez.<br>Personnalisez.<br><span class="gradient-text">C'est parti.</span></h2>
+          <p>BoardDeck fonctionne sur Windows et peut aussi se piloter depuis votre téléphone connecté au même réseau local.</p>
+          <a class="text-link" href="#telechargement">Obtenir BoardDeck <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="steps-list">
+          <div class="step-item">
+            <span class="step-number">01</span>
+            <div><h3>Lancez BoardDeck</h3><p>Téléchargez l'exécutable autonome pour Windows 64 bits.</p></div>
+          </div>
+          <div class="step-item">
+            <span class="step-number">02</span>
+            <div><h3>Créez votre deck</h3><p>Ajoutez vos actions, choisissez vos icônes et organisez vos pages.</p></div>
+          </div>
+          <div class="step-item">
+            <span class="step-number">03</span>
+            <div><h3>Connectez vos appareils</h3><p>Scannez le QR code et contrôlez votre PC depuis votre mobile.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap download-section" id="telechargement">
+      <div class="download-card">
+        <div class="download-orb" aria-hidden="true"></div>
+        <p class="eyebrow">BOARDDECK POUR WINDOWS</p>
+        <h2>Votre prochain raccourci<br>commence ici.</h2>
+        <p class="download-copy">Téléchargez la dernière version depuis la page officielle des releases GitHub.</p>
+        <a class="button button-primary button-download download-link" href="https://github.com/Snobixx/BoardDeck/releases/latest" target="_blank" rel="noopener noreferrer">
+          Voir les téléchargements
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M10 4l6 6-6 6"/></svg>
+        </a>
+        <p class="download-status" id="download-status">Windows 64 bits · Version <span id="download-version">1.0.2</span></p>
+        <p class="download-note" id="download-note">Les téléchargements officiels sont publiés sur GitHub Releases.</p>
+      </div>
+    </section>
+
+    <section class="section-wrap license-section" id="licence">
+      <div class="license-intro">
+        <p class="eyebrow">PROPRIÉTÉ INTELLECTUELLE</p>
+        <h2>Une licence claire.<br><span class="muted-heading">Tous droits réservés.</span></h2>
+        <p>BoardDeck peut être utilisé gratuitement, y compris dans un cadre professionnel. Le code et les éléments originaux restent la propriété de leur auteur.</p>
+      </div>
+      <details class="license-details">
+        <summary>
+          <span>Lire la licence propriétaire complète</span>
+          <span class="summary-icon" aria-hidden="true">+</span>
+        </summary>
+        <article class="license-document">
+          <h2>LICENCE PROPRIÉTAIRE | TOUS DROITS RÉSERVÉS</h2>
+          <p><strong>Copyright © 2026 Snobix. Tous droits réservés.</strong></p>
+
+          <h3>1. Propriété intellectuelle</h3>
+          <p>Le logiciel, son code source, son architecture, ses interfaces, ses éléments graphiques, ses fonctionnalités, sa documentation et l'ensemble de ses composants originaux sont et demeurent la propriété exclusive de leur auteur et de ses ayants droit.</p>
+          <p>Aucun élément de cette licence ne constitue une cession de droits de propriété intellectuelle.</p>
+
+          <h3>2. Autorisation d'utilisation</h3>
+          <p>L'auteur accorde à toute personne physique ou morale une licence d'utilisation :</p>
+          <ul>
+            <li>Non exclusive ;</li>
+            <li>Mondiale ;</li>
+            <li>Gratuite ;</li>
+            <li>Non transférable ;</li>
+            <li>Valable pour un usage personnel ou professionnel.</li>
+          </ul>
+          <p>Cette autorisation permet notamment :</p>
+          <ul>
+            <li>De télécharger le logiciel depuis ses sources officielles ;</li>
+            <li>De l'installer sur un ou plusieurs appareils Windows ;</li>
+            <li>De l'utiliser librement, y compris dans un environnement professionnel ou commercial ;</li>
+            <li>De l'exécuter conformément à sa destination.</li>
+          </ul>
+          <p>Cette autorisation ne confère aucun droit de propriété sur le logiciel.</p>
+
+          <h3>3. Restrictions</h3>
+          <p>Sans autorisation écrite préalable de l'auteur, il est strictement interdit, dans les limites permises par la législation applicable, de :</p>
+          <ul>
+            <li>Copier, reproduire ou redistribuer le code source ;</li>
+            <li>Publier ou mettre à disposition une version modifiée du logiciel ;</li>
+            <li>Modifier, adapter ou créer une œuvre dérivée du logiciel ;</li>
+            <li>Réutiliser tout ou partie du code dans un autre projet ;</li>
+            <li>Revendre, louer, sous-licencier ou commercialiser le logiciel ou ses composants ;</li>
+            <li>Republier le logiciel sur une autre plateforme en tant que distribution indépendante ;</li>
+            <li>S'approprier la paternité du projet ou prétendre en être l'auteur ;</li>
+            <li>Supprimer ou altérer les mentions de propriété intellectuelle ;</li>
+            <li>Extraire ou réutiliser les ressources, interfaces ou éléments originaux du logiciel.</li>
+          </ul>
+          <p>Les exceptions impératives prévues par la législation applicable demeurent réservées.</p>
+
+          <h3>4. Code source</h3>
+          <p>Le code source du logiciel n'est pas fourni au public.</p>
+          <p>Sa consultation, sa communication, sa reproduction ou sa réutilisation nécessitent une autorisation écrite préalable de son propriétaire, sauf exceptions légales applicables.</p>
+          <p>La mise à disposition d'une version compilée du logiciel ne donne aucun droit d'accès au code source.</p>
+
+          <h3>5. Utilisation commerciale</h3>
+          <p>L'utilisation du logiciel dans un cadre professionnel ou commercial est autorisée.</p>
+          <p>Toutefois, cette autorisation concerne uniquement l'utilisation du logiciel et ne permet pas à un tiers de le revendre, de le redistribuer, de le commercialiser ou de l'intégrer à un produit tiers sans accord écrit préalable de l'auteur.</p>
+
+          <h3>6. Absence de garantie</h3>
+          <p>Le logiciel est fourni « en l'état », dans les limites permises par la législation applicable.</p>
+          <p>L'auteur ne garantit pas l'absence totale d'erreurs, d'interruptions ou d'incompatibilités.</p>
+          <p>Cette disposition ne limite pas les garanties et responsabilités auxquelles il ne peut légalement être dérogé.</p>
+
+          <h3>7. Violation de la licence</h3>
+          <p>Toute utilisation non autorisée du logiciel, toute reproduction illicite ou toute atteinte aux droits de propriété intellectuelle de l'auteur pourra faire l'objet de mesures légales appropriées.</p>
+          <p>L'auteur se réserve le droit de demander réparation du préjudice subi conformément à la législation applicable.</p>
+
+          <h3>8. Modifications de la licence</h3>
+          <p>L'auteur se réserve le droit de modifier les conditions de cette licence pour les versions futures du logiciel.</p>
+          <p>Les versions précédemment distribuées restent soumises aux conditions applicables lors de leur mise à disposition, sauf accord contraire ou disposition légale impérative.</p>
+
+          <h3>9. Droit applicable</h3>
+          <p>La présente licence est régie par le droit français, sous réserve des règles impératives applicables.</p>
+          <p>Toute disposition jugée invalide n'affectera pas la validité des autres dispositions.</p>
+
+          <hr>
+          <p><strong>Tous droits réservés.</strong></p>
+          <p>Aucune autorisation de réutilisation, de modification ou de redistribution du logiciel n'est accordée au-delà des droits expressément prévus dans cette licence.</p>
+          <p><strong>Auteur :</strong> Snobix<br><strong>Projet :</strong> BoardDeck<br><strong>Contact :</strong> Soon..<br><strong>Année :</strong> 2026</p>
+        </article>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#accueil">
+      <span class="brand-mark" aria-hidden="true">
+        <img src="logo.png" alt="" width="34" height="34">
+      </span>
+      <span>Board<span class="brand-light">Deck</span></span>
+    </a>
+    <span>© 2026 Snobix · Tous droits réservés</span>
+    <a href="#licence">Licence propriétaire</a>
+  </footer>
+</body>
+</html>
